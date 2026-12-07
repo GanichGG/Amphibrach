@@ -6,6 +6,10 @@
 
 <p align="center">A desktop video editor that works like a design tool: frames and layers on a canvas, clips on a timeline.</p>
 
+<p align="center">
+  <img src="docs/screenshot.webp" alt="Amphibrach editor: a video frame on the canvas with layers, properties and the timeline">
+</p>
+
 > **Beta.** Expect bugs and changes, and keep copies of important projects.
 
 ## Download
