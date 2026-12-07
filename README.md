@@ -7,6 +7,13 @@
 <p align="center">A desktop video editor that works like a design tool: frames and layers on a canvas, clips on a timeline.</p>
 
 <p align="center">
+  <a href="https://github.com/GanichGG/Amphibrach/releases"><img src="https://img.shields.io/github/v/release/GanichGG/Amphibrach?include_prereleases&label=release&style=flat&labelColor=1b1b1b&color=d8bb89" alt="Latest release"></a>
+  <a href="https://github.com/GanichGG/Amphibrach/releases"><img src="https://img.shields.io/github/downloads/GanichGG/Amphibrach/total?label=downloads&style=flat&labelColor=1b1b1b&color=d8bb89" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/platform-Windows-d8bb89?style=flat&labelColor=1b1b1b&logo=windows&logoColor=white" alt="Platform: Windows">
+  <a href="https://github.com/GanichGG/Amphibrach/issues"><img src="https://img.shields.io/badge/feedback-issues-d8bb89?style=flat&labelColor=1b1b1b&color=d8bb89" alt="Feedback"></a>
+</p>
+
+<p align="center">
   <img src="docs/screenshot.webp" alt="Amphibrach editor: a video frame on the canvas with layers, properties and the timeline">
 </p>
 
