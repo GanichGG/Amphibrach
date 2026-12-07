@@ -9,8 +9,8 @@
 <p align="center">
   <a href="https://github.com/GanichGG/Amphibrach/releases"><img src="https://img.shields.io/github/v/release/GanichGG/Amphibrach?include_prereleases&label=Release&style=flat&labelColor=1b1b1b&color=d8bb89" alt="Latest release"></a>
   <a href="https://github.com/GanichGG/Amphibrach/releases"><img src="https://img.shields.io/github/downloads/GanichGG/Amphibrach/total?label=Downloads&style=flat&labelColor=1b1b1b&color=d8bb89" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/platform-Windows-d8bb89?style=flat&labelColor=1b1b1b&logo=windows&logoColor=white" alt="Platform: Windows">
-  <a href="https://github.com/GanichGG/Amphibrach/issues"><img src="https://img.shields.io/badge/feedback-issues-d8bb89?style=flat&labelColor=1b1b1b&color=d8bb89" alt="Feedback"></a>
+  <img src="https://img.shields.io/badge/Platform-Windows-d8bb89?style=flat&labelColor=1b1b1b&logo=windows&logoColor=white" alt="Platform: Windows">
+  <a href="https://github.com/GanichGG/Amphibrach/issues"><img src="https://img.shields.io/badge/Feedback-issues-d8bb89?style=flat&labelColor=1b1b1b&color=d8bb89" alt="Feedback"></a>
 </p>
 
 <p align="center">
